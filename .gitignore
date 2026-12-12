@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*.log
+.wrangler/
+.vscode/
+.DS_Store
+Thumbs.db
