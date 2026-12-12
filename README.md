@@ -1,2 +1,2 @@
 # .github
-Secure infrastructure, innovative software, and technology solutions. The foundation of the Mijax Systems ecosystem.
+Independent technology development focused on IT infrastructure, cybersecurity, automation, and software engineering.
